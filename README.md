@@ -1,17 +1,9 @@
 <h1 align="center">Hi 👋, I'm Seb</h1>
 <h3 align="center">A full stack developer from England</h3>
 
-- 🔭 I work for an **e-commerce business.** My job is primarily back end software development.
+- 🔭 I work for an **e-commerce business.** My role is back end software developer.
 
-- 🌱 I’m currently learning **Python / Django**
-
-- 👨‍💻 Check out my final bootcamp project - [https://github.com/SebLabbate/Melomane.git](https://github.com/SebLabbate/Melomane.git)
-
-- 💬 Ask me about **Ruby on Rails**
-
-- 📫 How to reach me **seb.94@hotmail.co.uk**
-
-- 📄 Learn about my experiences [https://flowcv.com/resume/v9op9gfvr1](https://flowcv.com/resume/v9op9gfvr1)
+- 🌱 I’m currently working with **Python / Django**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
