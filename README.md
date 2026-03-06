@@ -3,7 +3,7 @@
 
 - 🔭 I work for an **e-commerce business.** My role is back end software developer.
 
-- 🌱 I’m currently working with **Python / Django**
+- 🌱 I’m currently working with **Python / Django**.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
