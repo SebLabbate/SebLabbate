@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Seb</h1>
 <h3 align="center">A full stack developer from England</h3>
 
-- 🔭 I work for an **e-commerce business.** My role is back end software developer.
+- 🔭 I work for an **e-commerce business.** My role is back-end software developer.
 
 - 🌱 I’m currently working with **Python / Django**.
 
